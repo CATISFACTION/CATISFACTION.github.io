@@ -3,12 +3,12 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import profile from "../data/profile.json";
 ---
 
-<BaseLayout title="About" description={profile.bio} image={profile.profilePhoto.src}>
+<BaseLayout title="About" description={profile.bio} image="/uploads/projects/green-interior/green-interior.webp">
   <section class="page-hero">
     <div class="container hero-grid">
       <div data-reveal>
         <p class="eyebrow">About</p>
-        <h1 class="headline">A refined visual practice for interiors before they exist.</h1>
+        <h1 class="headline">Making the not-yet-built feel tangible.</h1>
       </div>
       <p class="body-large" data-reveal data-reveal-delay="0.1">{profile.bio}</p>
     </div>
@@ -17,7 +17,7 @@ import profile from "../data/profile.json";
   <section class="section profile-section">
     <div class="container profile-grid">
       <figure data-reveal>
-        <img src={profile.profilePhoto.src} alt={profile.profilePhoto.alt} loading="lazy" decoding="async" />
+        <img src="/uploads/projects/green-interior/green-interior.webp" alt="Dining interior with emerald velvet chairs and warm oak" loading="lazy" decoding="async" />
       </figure>
       <div class="profile-content" data-reveal data-reveal-delay="0.1">
         <p class="eyebrow">Experience</p>
@@ -54,7 +54,7 @@ import profile from "../data/profile.json";
 
 <style>
   .page-hero {
-    padding-block: clamp(72px, 13vw, 160px) clamp(48px, 8vw, 96px);
+    padding-block: 92px 72px;
   }
 
   .hero-grid,
@@ -62,7 +62,7 @@ import profile from "../data/profile.json";
   .expertise-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(280px, 0.74fr);
-    gap: clamp(2rem, 7vw, 6rem);
+    gap: 72px;
   }
 
   .body-large {
@@ -75,7 +75,7 @@ import profile from "../data/profile.json";
   }
 
   figure {
-    aspect-ratio: 4 / 5;
+    aspect-ratio: 1.35;
     margin: 0;
     overflow: hidden;
     background: var(--surface-muted);
@@ -93,8 +93,8 @@ import profile from "../data/profile.json";
     margin: 0;
     padding: 0;
     color: var(--text-muted);
-    font-size: 1.04rem;
-    line-height: 1.75;
+    font-size: 1rem;
+    line-height: 1.65;
     list-style: none;
   }
 
@@ -116,9 +116,7 @@ import profile from "../data/profile.json";
   h3 {
     margin: 0 0 1rem;
     font-size: 0.78rem;
-    font-weight: 800;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    font-weight: 600;
   }
 
   .list-columns ul {
@@ -139,6 +137,7 @@ import profile from "../data/profile.json";
     .expertise-grid,
     .list-columns {
       grid-template-columns: 1fr;
+      gap: 32px;
     }
   }
 </style>

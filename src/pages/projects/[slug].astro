@@ -110,19 +110,20 @@ const related = allProjects.filter((item) => item.data.slug !== data.slug).slice
 
 <style>
   .project-hero {
-    padding-block: clamp(54px, 10vw, 124px) 0;
+    padding-block: 76px 0;
   }
 
   .project-hero-grid,
   .body-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.68fr);
-    gap: clamp(2rem, 7vw, 6rem);
+    grid-template-columns: minmax(0, 1fr) 260px;
+    align-items: end;
+    gap: 48px;
   }
 
   .project-title {
     display: grid;
-    gap: 1.1rem;
+    gap: 16px;
   }
 
   .body-large {
@@ -149,9 +150,9 @@ const related = allProjects.filter((item) => item.data.slug !== data.slug).slice
   .project-facts {
     display: grid;
     align-content: start;
-    gap: 1.1rem;
+    gap: 16px;
     margin: 0;
-    padding: 1.3rem 0 0;
+    padding: 0;
   }
 
   .project-facts div {
@@ -160,11 +161,9 @@ const related = allProjects.filter((item) => item.data.slug !== data.slug).slice
   }
 
   dt {
-    color: var(--accent-strong);
-    font-size: 0.7rem;
-    font-weight: 800;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    color: var(--text-muted);
+    font-size: 0.78rem;
+    font-weight: 500;
   }
 
   dd {
@@ -175,10 +174,11 @@ const related = allProjects.filter((item) => item.data.slug !== data.slug).slice
 
   .cover {
     aspect-ratio: 16 / 9;
-    width: min(100% - 32px, 1320px);
-    margin: clamp(42px, 8vw, 86px) auto 0;
+    width: min(100% - 48px, 1320px);
+    margin: 48px auto 0;
     overflow: hidden;
     background: var(--surface-muted);
+    border-radius: 6px;
   }
 
   .cover img,
@@ -188,12 +188,15 @@ const related = allProjects.filter((item) => item.data.slug !== data.slug).slice
     object-fit: cover;
   }
 
+  .cover { aspect-ratio: 1.78; }
+  .cover img { width: 100%; height: 100%; }
+
   .project-body {
     border-bottom: 1px solid var(--line);
   }
 
   .gallery-section {
-    background: var(--surface);
+    background: var(--bg);
   }
 
   .gallery-grid {
@@ -203,7 +206,7 @@ const related = allProjects.filter((item) => item.data.slug !== data.slug).slice
   }
 
   .gallery-grid figure {
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 1.35;
     margin: 0;
     background: var(--surface-muted);
   }
@@ -238,16 +241,14 @@ const related = allProjects.filter((item) => item.data.slug !== data.slug).slice
   }
 
   .related-grid span {
-    font-family: "Iowan Old Style", Georgia, serif;
-    font-size: clamp(1.5rem, 3vw, 2.3rem);
+    font-size: 1.4rem;
+    font-weight: 600;
   }
 
   .related-grid small {
     color: var(--text-muted);
-    font-size: 0.72rem;
-    font-weight: 800;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 400;
   }
 
   @media (max-width: 760px) {
@@ -258,8 +259,7 @@ const related = allProjects.filter((item) => item.data.slug !== data.slug).slice
       grid-template-columns: 1fr;
     }
 
-    .gallery-grid figure.wide {
-      aspect-ratio: 4 / 3;
-    }
+    .gallery-grid figure.wide { aspect-ratio: 1.35; }
+    .cover { width: min(100% - 24px, 1320px); }
   }
 </style>

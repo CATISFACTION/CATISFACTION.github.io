@@ -9,7 +9,7 @@ import profile from "../data/profile.json";
     <div class="container contact-grid">
       <div data-reveal>
         <p class="eyebrow">Contact</p>
-        <h1 class="headline">Discuss a space, an image set, or an upcoming presentation.</h1>
+        <h1 class="headline">Let’s make your next project clear.</h1>
       </div>
       <div class="contact-panel" data-reveal data-reveal-delay="0.1">
         <p>{profile.availability}</p>
@@ -21,30 +21,30 @@ import profile from "../data/profile.json";
 
 <style>
   .contact-hero {
-    min-height: calc(100svh - 76px);
+    min-height: calc(100svh - 54px);
     display: grid;
     align-items: center;
-    padding-block: clamp(72px, 13vw, 150px);
+    padding-block: 96px;
   }
 
   .contact-grid {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(280px, 0.72fr);
-    gap: clamp(2rem, 7vw, 6rem);
+    gap: 80px;
   }
 
   .contact-panel {
     display: grid;
     align-content: start;
-    gap: 2rem;
+    gap: 28px;
     padding-top: 0.4rem;
   }
 
   .contact-panel > p {
     margin: 0;
     color: var(--text-muted);
-    font-size: 1.05rem;
-    line-height: 1.75;
+    font-size: 1rem;
+    line-height: 1.65;
   }
 
   @media (max-width: 760px) {

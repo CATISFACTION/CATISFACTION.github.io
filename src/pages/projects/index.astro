@@ -12,9 +12,9 @@ const projects = sortProjects(await getCollection("projects"));
   <section class="page-hero">
     <div class="container">
       <SectionHeading
-        eyebrow="Projects"
-        title="A portfolio built for atmosphere, clarity, and client decisions."
-        copy="Each project entry is managed through content collections and can be edited through the CMS."
+        eyebrow="Selected work"
+        title="Spaces, in detail."
+        copy="Interior studies shaped by light, material, and the way people move through a room."
       />
     </div>
   </section>
@@ -28,17 +28,17 @@ const projects = sortProjects(await getCollection("projects"));
 
 <style>
   .page-hero {
-    padding-block: clamp(72px, 13vw, 150px) 0;
+    padding-block: 88px 0;
   }
 
   .projects-section {
-    padding-block: clamp(48px, 8vw, 104px);
+    padding-block: 48px 112px;
   }
 
   .project-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: clamp(2.2rem, 6vw, 5.5rem) clamp(1.4rem, 3vw, 2.5rem);
+    gap: 64px 32px;
   }
 
   @media (max-width: 760px) {

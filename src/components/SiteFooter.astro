@@ -5,8 +5,8 @@ import profile from "../data/profile.json";
 <footer class="site-footer">
   <div class="container footer-inner">
     <div>
-      <p class="eyebrow">Portfolio</p>
       <p class="footer-title">{profile.name}</p>
+      <p class="footer-caption">Interior visualization · Dublin</p>
     </div>
     <div class="footer-meta">
       <a href={`mailto:${profile.contact.email}`}>{profile.contact.email}</a>
@@ -18,29 +18,34 @@ import profile from "../data/profile.json";
 <style>
   .site-footer {
     border-top: 1px solid var(--line);
-    padding-block: 44px;
-    background: var(--surface);
+    padding-block: 30px;
+    background: var(--bg);
   }
 
   .footer-inner {
     display: flex;
-    align-items: end;
+    align-items: center;
     justify-content: space-between;
     gap: 1.5rem;
   }
 
   .footer-title {
     margin: 0;
-    font-family: "Iowan Old Style", Georgia, serif;
-    font-size: clamp(1.7rem, 4vw, 3rem);
-    line-height: 1;
+    font-size: 0.95rem;
+    font-weight: 600;
+  }
+
+  .footer-caption {
+    margin: 6px 0 0;
+    color: var(--text-muted);
+    font-size: 0.8rem;
   }
 
   .footer-meta {
     display: grid;
     gap: 0.35rem;
     color: var(--text-muted);
-    font-size: 0.9rem;
+    font-size: 0.82rem;
     text-align: right;
   }
 

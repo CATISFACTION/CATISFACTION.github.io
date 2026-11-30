@@ -1,6 +1,6 @@
 # Olesia Pivtorak Portfolio
 
-Premium static portfolio website for a professional 3D Visualizer and Interior Designer.
+Minimal, image-led portfolio for Olesia Pivtorak's interior visualization practice.
 
 Built with Astro, Tailwind CSS, Astro Content Collections, MDX, Motion One, Lucide icons, Decap CMS, and GitHub Pages.
 
